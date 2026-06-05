@@ -19,19 +19,11 @@
 
 ## 🛠️ Tech Stack
 
-<table>
-<tr>
-<td valign="top">
-
 ### Languages
 - Java
 - SQL
 - Python (Basic)
 - C++ (Basic)
-
-</td>
-
-<td valign="top">
 
 ### Backend
 - Spring Boot
@@ -41,9 +33,10 @@
 - JSP
 - REST APIs
 
-</td>
-
-<td valign="top">
+### Frontend
+- HTML5
+- CSS3
+- Bootstrap
 
 ### Database
 - MySQL
@@ -56,37 +49,33 @@
 - Postman
 - JUnit
 
-</td>
-</tr>
-</table>
-
 ---
 
 ## 🚀 Featured Projects
 
 ### Employee Management REST API
-**Tech Stack:** Spring Boot, Hibernate, MySQL, Maven, Postman
+- Spring Boot
+- Hibernate
+- MySQL
+- Maven
+- Postman
 
-- Developed a RESTful API for employee management
-- Implemented CRUD operations using Spring Boot and Hibernate
-- Integrated MySQL database for persistent storage
-- Tested endpoints using Postman
+RESTful API for employee management with CRUD operations and database integration.
 
 ### Student Management System
-**Tech Stack:** Java, JDBC, MySQL
+- Java
+- JDBC
+- MySQL
 
-- Built a student management application
-- Performed CRUD operations using JDBC
-- Applied OOP principles for modular design
-- Used prepared statements for secure database interaction
+Application for managing student records with efficient database operations.
 
 ### Online Quiz Web Application
-**Tech Stack:** Servlets, JSP, JDBC, MySQL
+- Servlets
+- JSP
+- JDBC
+- MySQL
 
-- Developed a dynamic quiz platform
-- Implemented session-based authentication
-- Added score calculation and timer functionality
-- Managed backend processing using Servlets and JSP
+Web-based quiz platform with authentication, score tracking, and timer functionality.
 
 ---
 
@@ -94,9 +83,9 @@
 
 - Object-Oriented Programming (OOP)
 - Data Structures & Algorithms
-- Database Management Systems (DBMS)
+- Database Management Systems
 - REST Architecture
-- Software Development Lifecycle (SDLC)
+- Software Development Lifecycle
 
 ---
 
@@ -107,10 +96,18 @@
 
 ---
 
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=S-Ravikumar6&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=S-Ravikumar6&layout=compact)
+
+---
+
 ## 📫 Connect With Me
 
-- LinkedIn: www.linkedin.com/in/s-ravi-kumar-17h06b2005d
-- GitHub: github.com/S-Ravikumar6
+- LinkedIn: https://www.linkedin.com/in/s-ravi-kumar-17h06b2005d
+- GitHub: https://github.com/S-Ravikumar6
 - Email: s.ravikumar1706@gmail.com
 
 ---
