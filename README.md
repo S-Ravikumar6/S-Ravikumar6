@@ -1,40 +1,52 @@
-<h1 align="center">Hi 👋, I'm S. Ravikumar</h1>
+<div align="center">
 
-<h3 align="center">
-Software Engineer • Java Backend Developer • QA Engineer
-</h3>
+# Hi 👋 I'm S. Ravikumar
 
-<p align="center">
-Building scalable backend applications with Java & Spring Boot while ensuring software quality through testing and automation.
-</p>
+### Software Engineer | Java Backend Developer | QA Engineer
+
+Building reliable backend systems with Java & Spring Boot while ensuring software quality through testing, automation, and clean engineering practices.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/s-ravi-kumar-17h06b2005d)
+[![GitHub](https://img.shields.io/badge/GitHub-S--Ravikumar6-black?logo=github)](https://github.com/S-Ravikumar6)
+[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:s.ravikumar1706@gmail.com)
+
+</div>
 
 ---
 
-# 🚀 About Me
+# 👨‍💻 Who Am I?
 
-🎓 B.Tech in Artificial Intelligence & Machine Learning (CGPA: 8.55) :contentReference[oaicite:0]{index=0}
+🎓 B.Tech in Artificial Intelligence & Machine Learning
 
-💻 Passionate Software Engineer with hands-on experience in Java, Spring Boot, REST APIs, Hibernate, JDBC, MySQL, and Backend Development through multiple real-world projects. :contentReference[oaicite:1]{index=1}
+💻 Passionate about building scalable backend applications using Java, Spring Boot, Hibernate, REST APIs, JDBC, and MySQL.
 
-🧪 Experienced in Manual Testing, Functional Testing, API Testing (Postman), and REST Assured Automation. :contentReference[oaicite:2]{index=2}
+🧪 Hands-on experience in Manual Testing, Functional Testing, API Testing (Postman), and REST Assured Automation.
 
-📈 Strong understanding of
+📚 I enjoy transforming ideas into reliable software through clean architecture, testing, and continuous learning.
 
-- Object-Oriented Programming (OOP)
-- Data Structures & Algorithms
-- RESTful API Design
-- SQL & Database Design
-- Software Development Life Cycle (SDLC)
-- MVC Architecture
-- Git & Version Control
+---
 
-🎯 Currently seeking opportunities as
+# 🚀 What I Bring
 
-- Software Engineer
-- Java Backend Developer
-- Java Full Stack Developer
-- Associate Software Engineer
-- QA Engineer
+✔ REST API Development
+
+✔ Backend System Design
+
+✔ Java & Spring Boot Development
+
+✔ Database Design with MySQL
+
+✔ API Documentation using Swagger/OpenAPI
+
+✔ Input Validation & Exception Handling
+
+✔ Manual & API Testing
+
+✔ REST Assured Automation
+
+✔ Git & Version Control
+
+✔ Problem Solving & Debugging
 
 ---
 
@@ -42,99 +54,113 @@ Building scalable backend applications with Java & Spring Boot while ensuring so
 
 ## 💰 Smart Expense Tracker API
 
-✔ RESTful CRUD APIs
+A production-style RESTful backend application built using Spring Boot.
 
-✔ Bean Validation
+### Highlights
 
-✔ Global Exception Handling
+- RESTful CRUD APIs
+- Bean Validation
+- Global Exception Handling
+- Swagger/OpenAPI Documentation
+- Category-wise Expense Summary
+- Total Expense Calculation
+- Postman API Testing
 
-✔ Swagger/OpenAPI Documentation
-
-✔ Category-wise Expense Summary
-
-✔ Total Expense Calculation
-
-✔ Postman Tested
+🔗 **Repository:**  
+https://github.com/S-Ravikumar6/smart-expense-tracker-api
 
 ---
 
 ## 👨‍💼 Employee Management REST API
 
-✔ Spring Boot
+Designed a scalable Employee Management backend using Spring Boot and Spring Data JPA.
 
-✔ Spring Data JPA
+**Key Features**
 
-✔ Hibernate
-
-✔ MySQL
-
-✔ REST APIs
-
-✔ Maven
-
-✔ Postman
+- CRUD Operations
+- Spring Data JPA
+- Hibernate ORM
+- MySQL Database
+- Maven
+- REST APIs
+- Postman Testing
 
 ---
 
 ## 📝 Online Quiz Web Application
 
-✔ Java Servlets
+Developed a Java web application following the MVC architecture.
 
-✔ JSP
+**Key Features**
 
-✔ JDBC
-
-✔ Authentication
-
-✔ Session Management
-
-✔ Apache Tomcat
-
----
-
-## 🧪 QA Engineering Projects
-
-✔ Manual Testing
-
-✔ Functional Testing
-
-✔ REST API Testing
-
-✔ REST Assured Automation
-
-✔ Selenium (Learning)
-
-✔ Bug Reporting
-
-✔ Test Case Design
+- Secure Login
+- Session Management
+- Quiz Timer
+- JDBC
+- Servlets & JSP
+- Apache Tomcat
 
 ---
 
-# 🛠️ Tech Stack
+## 🧪 Quality Assurance Projects
+
+Worked on independent QA projects involving:
+
+- Manual Testing
+- Functional Testing
+- REST API Testing
+- REST Assured Automation
+- Bug Reporting
+- Test Case Design
+- Cross Browser Testing
+- Mobile Responsiveness Testing
+
+---
+
+# 🛠 Tech Stack
 
 ### Languages
 
-☕ Java • SQL • Python • C++
+`Java` `SQL` `Python` `C++`
 
 ### Backend
 
-Spring Boot • Spring Data JPA • Hibernate • JDBC • Servlets • JSP • REST APIs
+`Spring Boot`
+`Spring Data JPA`
+`Hibernate`
+`JDBC`
+`Servlets`
+`JSP`
+`REST APIs`
 
 ### Frontend
 
-HTML5 • CSS3 • Bootstrap • JavaScript
+`HTML5`
+`CSS3`
+`Bootstrap`
+`JavaScript`
 
 ### Database
 
-MySQL
+`MySQL`
 
 ### Testing
 
-Postman • REST Assured • Selenium • TestNG
+`Postman`
+`REST Assured`
+`Selenium`
+`TestNG`
 
 ### Tools
 
-Git • GitHub • Maven • Gradle • IntelliJ IDEA • Apache Tomcat • JUnit • Swagger
+`Git`
+`GitHub`
+`Maven`
+`Gradle`
+`JUnit`
+`Swagger`
+`Apache Tomcat`
+`IntelliJ IDEA`
 
 ---
 
@@ -159,22 +185,30 @@ Git • GitHub • Maven • Gradle • IntelliJ IDEA • Apache Tomcat • JUni
 
 ---
 
-# 📫 Let's Connect
+# 🎯 Career Objective
 
-📧 **Email**
+I'm actively seeking opportunities where I can contribute as a:
 
-s.ravikumar1706@gmail.com
+- Software Engineer
+- Java Backend Developer
+- Java Full Stack Developer
+- Associate Software Engineer
+- QA Engineer
+- Test Automation Engineer
 
-💼 **LinkedIn**
-
-https://www.linkedin.com/in/s-ravi-kumar-17h06b2005d
-
-💻 **GitHub**
-
-https://github.com/S-Ravikumar6
+I enjoy solving real-world problems through clean code, continuous learning, and collaborative software development.
 
 ---
 
-# 💡 Motto
+# 🤝 Let's Connect
 
-> "I enjoy solving real-world problems through clean code, continuous learning, and building reliable software."
+📧 **Email:**  
+**s.ravikumar1706@gmail.com**
+
+💼 **LinkedIn:**  
+**www.linkedin.com/in/s-ravi-kumar-17h06b2005d**
+
+💻 **GitHub:**  
+**github.com/S-Ravikumar6**
+
+⭐ *"Code with purpose. Test with precision. Learn continuously."*
