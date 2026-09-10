@@ -1,214 +1,53 @@
+<!-- =========================================================
+   ADVANCED GITHUB PROFILE README — S. RAVIKUMAR
+   High visual impact + clean professional design
+========================================================= -->
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="60" />
+</div>
+
 <div align="center">
 
-# Hi 👋 I'm S. Ravikumar
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=2800&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&lines=S.+Ravikumar;Java+Backend+Developer;Spring+Boot+%7C+REST+APIs+%7C+MySQL;Building+Reliable+Software;Code.+Test.+Improve." alt="Typing Animation" />
 
-### Software Engineer | Java Backend Developer | QA Engineer
+<br/>
 
-Building reliable backend systems with Java & Spring Boot while ensuring software quality through testing, automation, and clean engineering practices.
+### Software Engineer • Java Backend Developer • QA & Automation
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/s-ravi-kumar-17h06b2005d)
-[![GitHub](https://img.shields.io/badge/GitHub-S--Ravikumar6-black?logo=github)](https://github.com/S-Ravikumar6)
-[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:s.ravikumar1706@gmail.com)
+**Turning ideas into clean, reliable, production-ready systems**
+
+<br/>
+
+<a href="https://www.linkedin.com/in/s-ravi-kumar-17h06b2005d">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://github.com/S-Ravikumar6">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://leetcode.com/u/ravi_LeetCode_/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+&nbsp;
+<a href="mailto:s.ravikumar1706@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=S-Ravikumar6&label=Profile%20Views&color=58A6FF&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
 ---
 
-# 👨‍💻 Who Am I?
-
-🎓 B.Tech in Artificial Intelligence & Machine Learning
-
-💻 Passionate about building scalable backend applications using Java, Spring Boot, Hibernate, REST APIs, JDBC, and MySQL.
-
-🧪 Hands-on experience in Manual Testing, Functional Testing, API Testing (Postman), and REST Assured Automation.
-
-📚 I enjoy transforming ideas into reliable software through clean architecture, testing, and continuous learning.
-
----
-
-# 🚀 What I Bring
-
-✔ REST API Development
-
-✔ Backend System Design
-
-✔ Java & Spring Boot Development
-
-✔ Database Design with MySQL
-
-✔ API Documentation using Swagger/OpenAPI
-
-✔ Input Validation & Exception Handling
-
-✔ Manual & API Testing
-
-✔ REST Assured Automation
-
-✔ Git & Version Control
-
-✔ Problem Solving & Debugging
-
----
-
-# 💼 Featured Projects
-
-## 💰 Smart Expense Tracker API
-
-A production-style RESTful backend application built using Spring Boot.
-
-### Highlights
-
-- RESTful CRUD APIs
-- Bean Validation
-- Global Exception Handling
-- Swagger/OpenAPI Documentation
-- Category-wise Expense Summary
-- Total Expense Calculation
-- Postman API Testing
-
-🔗 **Repository:**  
-https://github.com/S-Ravikumar6/smart-expense-tracker-api
-
----
-
-## 👨‍💼 Employee Management REST API
-
-Designed a scalable Employee Management backend using Spring Boot and Spring Data JPA.
-
-**Key Features**
-
-- CRUD Operations
-- Spring Data JPA
-- Hibernate ORM
-- MySQL Database
-- Maven
-- REST APIs
-- Postman Testing
-
----
-
-## 📝 Online Quiz Web Application
-
-Developed a Java web application following the MVC architecture.
-
-**Key Features**
-
-- Secure Login
-- Session Management
-- Quiz Timer
-- JDBC
-- Servlets & JSP
-- Apache Tomcat
-
----
-
-## 🧪 Quality Assurance Projects
-
-Worked on independent QA projects involving:
-
-- Manual Testing
-- Functional Testing
-- REST API Testing
-- REST Assured Automation
-- Bug Reporting
-- Test Case Design
-- Cross Browser Testing
-- Mobile Responsiveness Testing
-
----
-
-# 🛠 Tech Stack
-
-### Languages
-
-`Java` `SQL` `Python` `C++`
-
-### Backend
-
-`Spring Boot`
-`Spring Data JPA`
-`Hibernate`
-`JDBC`
-`Servlets`
-`JSP`
-`REST APIs`
-
-### Frontend
-
-`HTML5`
-`CSS3`
-`Bootstrap`
-`JavaScript`
-
-### Database
-
-`MySQL`
-
-### Testing
-
-`Postman`
-`REST Assured`
-`Selenium`
-`TestNG`
-
-### Tools
-
-`Git`
-`GitHub`
-`Maven`
-`Gradle`
-`JUnit`
-`Swagger`
-`Apache Tomcat`
-`IntelliJ IDEA`
-
----
-
-# 🌱 Currently Learning
-
-- Spring Security
-- Microservices
-- Docker
-- AWS Cloud
-- CI/CD
-- Selenium WebDriver
-- TestNG
-- JIRA
-
----
-
-# 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=S-Ravikumar6&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=S-Ravikumar6&layout=compact&theme=tokyonight)
-
----
-
-# 🎯 Career Objective
-
-I'm actively seeking opportunities where I can contribute as a:
-
-- Software Engineer
-- Java Backend Developer
-- Java Full Stack Developer
-- Associate Software Engineer
-- QA Engineer
-- Test Automation Engineer
-
-I enjoy solving real-world problems through clean code, continuous learning, and collaborative software development.
-
----
-
-# 🤝 Let's Connect
-
-📧 **Email:**  
-**s.ravikumar1706@gmail.com**
-
-💼 **LinkedIn:**  
-**www.linkedin.com/in/s-ravi-kumar-17h06b2005d**
-
-💻 **GitHub:**  
-**github.com/S-Ravikumar6**
-
-⭐ *"Code with purpose. Test with precision. Learn continuously."*
+## 👨‍💻 About Me
+
+```diff
++ B.Tech Artificial Intelligence & Machine Learning (CGPA 8.55)
++ Junior Software Intern @ V2V Tech (Live product teams)
++ Strong focus on Java • Spring Boot • REST APIs • MySQL
++ Hands-on experience in Manual + API Testing & Automation
++ Clean code • Proper testing • Continuous improvement
